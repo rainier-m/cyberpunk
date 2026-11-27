@@ -179,7 +179,10 @@ const COLORS_ONLY: ThemeSetArgs = {
 const LOOK: ThemeSetArgs = {
   ...COLORS_ONLY,
   style: {
-    Heading: { color: YELLOW, fontWeight: 'bold', letterSpacing: 1 },
+    // Themes take only generic fonts, so this approximates a squared-off
+    // techno face such as Electrolize: wide-set mono headings, airy sans text.
+    Text: { fontFamily: ['sans'], letterSpacing: 0.3 },
+    Heading: { color: YELLOW, fontFamily: ['mono'], fontWeight: 'bold', letterSpacing: 2 },
     UserMessage: {
       color: '#f1f2ff',
       backgroundColor: '#14120a',
